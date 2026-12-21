@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.quath.lab.stage320b",
+      "sha256_cert_fingerprints": [
+        "B0:78:E6:4D:9A:71:76:6B:95:17:F0:1B:EF:A3:A2:F7:1D:19:B0:60:5E:2D:C8:B5:D4:76:2A:BC:03:62:C6:50"
+      ]
+    }
+  }
+]
